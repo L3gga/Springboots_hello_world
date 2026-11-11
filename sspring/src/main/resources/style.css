@@ -1,0 +1,9 @@
+/* Color the horizontal track line */
+.slider .track {
+    -fx-background-color: red;
+}
+
+/* Color the draggable circle knob */
+.slider .thumb {
+    -fx-background-color: red;
+}
